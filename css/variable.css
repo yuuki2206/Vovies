@@ -1,0 +1,47 @@
+
+
+/**
+ * Đây là tập tin chứa tất cả các biến toàn cục cho các thuộc tính CSS
+ */
+
+ :root { /* :root chọn phần tử gốc của tài liệu HTML, thường là <html> */
+
+  /**
+   * Colors (Màu sắc)
+   * Các biến màu sắc được định nghĩa dưới dạng hsl hoặc hsla cho phép dễ dàng chỉnh sửa các sắc thái màu.
+   */
+  
+   --rich-black-fogra-30:   hsl(0, 0%, 0%); /* Màu đen (mã màu đen cơ bản) */
+   --rich-black-fogra-29:   hsl(0, 0%, 32%); /* Màu đen đậm với một chút màu xanh tím */
+   --oxford-blue-50:        hsla(218, 39%, 14%, 0.8); /* Màu xanh đậm Oxford với độ trong suốt 80% */
+   --oxford-blue:           hsl(210, 2%, 16%); /* Màu xanh đậm Oxford (không có độ trong suốt) */
+   --light-azure:           hsl(0, 0%, 100%); /* Màu xanh da trời sáng (Azure) */
+   --off-white:             hsl(223, 100%, 99%); /* Màu trắng ngà (màu sáng nhưng không phải trắng tinh) */
+   --yellow:                hsl(45, 100%, 54%); /* Màu vàng tươi */
+   --white:                 hsl(0, 0%, 100%); /* Màu trắng tinh */
+   --azure:                 hsl(210, 100%, 4%); /* Màu xanh Azure tươi sáng */
+
+  /**
+   * Typography (Kiểu chữ)
+   * Các biến định nghĩa phông chữ và kích thước chữ sẽ được sử dụng trong toàn bộ trang.
+   */
+
+  --ff-inter: "Inter", sans-serif; /* Phông chữ chính là "Inter", nếu không có sẽ sử dụng sans-serif */
+  
+  --section-heading: 40px; /* Kích thước chữ cho tiêu đề các phần (section) */
+  --fs-lg:           22px; /* Kích thước chữ lớn */
+  --fs-md:           17px; /* Kích thước chữ trung bình */
+  --fs-sm:           14px; /* Kích thước chữ nhỏ */
+  --fs-x-sm:         12px; /* Kích thước chữ rất nhỏ (extra small) */
+  
+  --fw-7: 700; /* Độ đậm của chữ (font-weight: bold) */
+  --fw-6: 600; /* Độ đậm của chữ */
+  --fw-5: 500; /* Độ đậm của chữ */
+
+  /**
+   * Spacing (Khoảng cách)
+   * Các biến này giúp quản lý khoảng cách và lề giữa các phần tử trong trang.
+   */
+  
+  --px: 120px; /* Khoảng cách padding-left và padding-right */
+}

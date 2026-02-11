@@ -1,0 +1,104 @@
+/*-------------------------------------*\
+  #reset.css
+\*-------------------------------------*/
+
+/**
+ * Xóa margin và padding mặc định trên tất cả các phần tử
+ */
+
+ * {
+  margin: 0;
+  padding: 0;
+  transition: all 0.5s ease; /* Thêm hiệu ứng chuyển động khi có thay đổi */
+}
+
+/**
+ * Thiết lập box-sizing theo mô hình trực quan hơn để tính toán kích thước phần tử
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/**
+ * Thiết lập font mặc định cho toàn bộ trang
+ */
+
+html { font-family: var(--ff-inter); }
+
+/**
+ * Màu mặc định cho tất cả tiêu đề
+ */
+
+h1, h2, h3, h4, h5, h6 { color: var(--white); }
+
+/**
+ * Thiết lập màu nền, màu chữ mặc định và cải thiện độ hiển thị văn bản
+ */
+
+body {
+  background: var(--rich-black-fogra-29);
+  color: var(--off-white);
+  -webkit-font-smoothing: antialiased; /* Cải thiện độ mịn cho font chữ */
+}
+
+/**
+ * Điều chỉnh các thuộc tính mặc định cho ảnh
+ */
+
+img {
+  display: block; /* Loại bỏ khoảng trắng dưới hình ảnh */
+  width: 100%;    /* Đặt ảnh chiếm toàn bộ chiều rộng của phần tử chứa */
+  height: 100%;   /* Đặt ảnh chiếm toàn bộ chiều cao của phần tử chứa */
+  pointer-events: none; /* Ngăn người dùng nhấp chuột vào ảnh */
+  object-fit: cover; /* Cắt ảnh cho vừa phần tử chứa */
+}
+
+/**
+ * Loại bỏ các thiết lập mặc định của form và các thành phần form
+ */
+
+input, button, select {
+  font: inherit;   /* Giữ nguyên font chữ từ phần tử cha */
+  background: none; /* Xóa màu nền mặc định */
+  border: none;    /* Xóa đường viền mặc định */
+  outline: none;   /* Xóa đường viền bao khi chọn */
+}
+
+/**
+ * Thiết lập mặc định cho nút bấm
+ */
+
+button {
+  color: var(--off-white); /* Màu chữ nút bấm */
+  cursor: pointer;         /* Thay đổi con trỏ khi di chuột vào nút */
+}
+
+/**
+ * Xóa ký hiệu mặc định của các phần tử danh sách
+ */
+
+li { list-style: none; }
+
+/**
+ * Điều chỉnh thiết lập mặc định của liên kết
+ */
+
+a {
+  text-decoration: none; /* Xóa gạch chân mặc định */
+  display: block;        /* Đặt liên kết thành khối */
+  color: var(--off-white); /* Đặt màu chữ cho liên kết */
+}
+
+/**
+ * Thay đổi phong cách của thanh cuộn mặc định
+ */
+
+::-webkit-scrollbar {
+  background: transparent;             /* Màu nền thanh cuộn trong suốt */
+  border-left: 1px solid var(--oxford-blue); /* Viền bên trái thanh cuộn */
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--light-azure);            /* Màu thanh trượt */
+  border-radius: 5em;                        /* Bo tròn thanh trượt */
+  border: 3px solid var(--rich-black-fogra-29); /* Viền ngoài thanh trượt */
+}

@@ -1,0 +1,127 @@
+/* Áp dụng các thuộc tính chung cho tất cả các phần tử */
+* {
+  margin: 0; /* Xóa bỏ khoảng cách mặc định xung quanh tất cả các phần tử */
+  padding: 0; /* Xóa bỏ khoảng cách bên trong của tất cả các phần tử */
+  box-sizing: border-box; /* Đảm bảo chiều rộng và chiều cao tính cả padding và border */
+  font-family: Arial, sans-serif; /* Thiết lập font chữ mặc định cho toàn bộ trang */
+}
+
+/* Đặt nền cho body và căn giữa nội dung */
+body {
+  background-color: #f4f4f4; /* Màu nền của trang là màu xám nhạt */
+  display: flex; /* Sử dụng flexbox để căn giữa nội dung */
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  align-items: center; /* Căn giữa theo chiều dọc */
+  height: 100vh; /* Chiều cao của body chiếm toàn bộ chiều cao cửa sổ trình duyệt */
+}
+
+/* Phần chứa form với chiều rộng cố định và bóng đổ */
+.container {
+  width: 800px; /* Chiều rộng của container là 800px */
+  background-color: #fff; /* Màu nền trắng */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* Thêm bóng đổ nhẹ cho container */
+  display: flex; /* Sử dụng flexbox để hiển thị các phần tử con */
+  padding: 20px; /* Khoảng cách giữa các phần tử trong container */
+}
+
+/* Đặt chiều rộng 100% cho form container để bao quát toàn bộ không gian */
+.form-container {
+  display: flex; /* Dùng flexbox để căn chỉnh các form-box bên trong */
+  justify-content: space-between; /* Tạo khoảng cách đều giữa các phần tử con */
+  width: 100%; /* Đảm bảo form-container chiếm toàn bộ chiều rộng của container */
+}
+
+/* Thiết lập chiều rộng của các form-box là 48% của container */
+.form-box {
+  width: 48%; /* Chiếm 48% chiều rộng container */
+}
+
+/* Tiêu đề form với font-size và màu sắc */
+h2 {
+  font-size: 24px; /* Kích thước font của tiêu đề là 24px */
+  margin-bottom: 20px; /* Khoảng cách phía dưới tiêu đề */
+  color: #333; /* Màu chữ của tiêu đề */
+}
+
+/* Thiết lập form để các phần tử con được sắp xếp theo chiều dọc */
+form {
+  display: flex; /* Sử dụng flexbox để dễ dàng sắp xếp các phần tử trong form */
+  flex-direction: column; /* Các phần tử con sẽ được sắp xếp theo chiều dọc */
+}
+
+/* Đặt kiểu dáng cho nhãn của các input */
+label {
+  font-size: 14px; /* Kích thước font của label là 14px */
+  margin-bottom: 8px; /* Khoảng cách dưới label */
+  color: #666; /* Màu chữ của label */
+}
+
+/* Thiết lập kiểu dáng cho các trường nhập liệu */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  padding: 10px; /* Khoảng cách bên trong các input */
+  border: 1px solid #ccc; /* Đường viền màu xám nhạt */
+  border-radius: 3px; /* Bo tròn các góc của input */
+  margin-bottom: 20px; /* Khoảng cách dưới mỗi input */
+  font-size: 14px; /* Kích thước font của chữ nhập vào */
+}
+
+/* Thiết lập kiểu dáng cho checkbox */
+input[type="checkbox"] {
+  margin-right: 8px; /* Khoảng cách bên phải checkbox */
+}
+
+/* Đặt kiểu dáng cho phần liên kết nhớ mật khẩu và quên mật khẩu */
+.remember-forgot {
+  display: flex; /* Sử dụng flexbox để căn chỉnh các phần tử con */
+  justify-content: space-between; /* Tạo khoảng cách đều giữa các phần tử con */
+  align-items: center; /* Căn chỉnh các phần tử theo chiều dọc */
+  margin-bottom: 20px; /* Khoảng cách dưới phần này */
+}
+
+/* Đặt kiểu dáng cho các liên kết */
+a {
+  text-decoration: none; /* Loại bỏ gạch chân của các liên kết */
+  color: #333; /* Màu chữ của liên kết */
+  font-size: 14px; /* Kích thước font của liên kết */
+}
+
+/* Thiết lập hiệu ứng hover cho các liên kết */
+a:hover {
+  text-decoration: underline; /* Thêm gạch chân khi người dùng hover vào liên kết */
+}
+
+/* Đặt kiểu dáng cho các nút bấm */
+.btn {
+  background-color: rgb(110, 110, 253); /* Màu nền của nút là màu xanh tím nhạt */
+  color: rgb(0, 0, 0); /* Màu chữ của nút là màu đen */
+  padding: 10px 0; /* Khoảng cách trên dưới và trái phải cho nút */
+  border: none; /* Không có đường viền */
+  border-radius: 3px; /* Bo tròn các góc của nút */
+  font-size: 16px; /* Kích thước font của chữ trong nút */
+  cursor: pointer; /* Đổi con trỏ thành hình tay khi hover vào nút */
+}
+
+/* Thiết lập hiệu ứng hover cho nút bấm */
+.btn:hover {
+  background-color: #878787; /* Màu nền của nút thay đổi khi hover */
+}
+
+/* Đặt kiểu dáng cho phần chính sách */
+.policy {
+  font-size: 12px; /* Kích thước font của phần chính sách */
+  color: #666; /* Màu chữ của phần chính sách */
+  margin-bottom: 20px; /* Khoảng cách dưới phần này */
+}
+
+/* Đặt kiểu dáng cho các liên kết trong phần chính sách */
+.policy a {
+  color: #000080; /* Màu chữ của các liên kết trong phần chính sách */
+  text-decoration: none; /* Loại bỏ gạch chân */
+}
+
+/* Thiết lập hiệu ứng hover cho các liên kết trong phần chính sách */
+.policy a:hover {
+  text-decoration: underline; /* Thêm gạch chân khi hover vào liên kết */
+}

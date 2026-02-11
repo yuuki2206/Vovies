@@ -1,0 +1,179 @@
+/* Global Reset Styles */
+/* Xóa bỏ margin và padding mặc định cho tất cả các phần tử */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Đảm bảo padding và border không làm thay đổi kích thước phần tử */
+}
+
+/* General Styles */
+/* Thiết lập phông chữ và màu nền cho toàn bộ trang */
+body {
+    font-family: 'Inter', sans-serif; /* Sử dụng font 'Inter' */
+    background-color: #333; /* Nền màu xám đậm */
+    color: #fff; /* Chữ màu trắng */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container Styles */
+/* Căn giữa nội dung trang và giới hạn chiều rộng */
+.container {
+    width: 90%; /* Chiếm 90% chiều rộng trang */
+    max-width: 1200px; /* Chiều rộng tối đa là 1200px */
+    margin: 20px auto; /* Căn giữa container */
+    background-color: #222; /* Nền màu xám đậm hơn */
+    padding: 20px;
+    border-radius: 8px; /* Bo tròn góc container */
+}
+
+/* Header Styles */
+/* Thiết lập bố cục cho thanh điều hướng */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Căn giữa và giãn đều các phần tử */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    padding-bottom: 15px;
+    border-bottom: 1px solid #444; /* Đường kẻ dưới thanh navbar */
+}
+
+/* Logo Styles */
+/* Định kích thước cho logo */
+.navbar-brand img {
+    width: 150px; /* Đặt chiều rộng cố định cho logo */
+}
+
+/* Menu Navigation */
+/* Thiết lập bố cục cho các mục menu */
+.navbar-nav {
+    list-style-type: none; /* Xóa dấu chấm cho danh sách */
+    display: flex;
+    gap: 15px; /* Khoảng cách giữa các mục */
+    padding: 0;
+}
+
+/* Các mục menu được hiển thị dưới dạng inline */
+.navbar-nav li {
+    display: inline-block;
+}
+
+/* Định kiểu cho liên kết trong menu */
+.navbar-nav a {
+    color: #fff; /* Màu chữ trắng */
+    text-decoration: none; /* Bỏ gạch chân */
+    transition: color 0.3s; /* Thêm hiệu ứng chuyển màu */
+}
+
+/* Đổi màu khi hover vào liên kết */
+.navbar-nav a:hover {
+    color: #007bff; /* Đổi màu xanh khi hover */
+}
+
+/* Search Form Styles */
+/* Căn chỉnh form tìm kiếm trong navbar */
+.navbar-form {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    gap: 10px; /* Khoảng cách giữa các phần tử */
+}
+
+/* Trường nhập liệu cho tìm kiếm */
+.navbar-form input {
+    padding: 5px; /* Khoảng cách bên trong */
+    border: none; /* Xóa viền */
+    border-radius: 3px; /* Bo tròn góc */
+    outline: none; /* Bỏ viền khi focus */
+}
+
+/* Nút bấm tìm kiếm */
+.navbar-form-btn {
+    background-color: #007bff; /* Nút màu xanh */
+    border: none;
+    color: white; /* Chữ màu trắng */
+    padding: 5px 10px; /* Kích thước nút */
+    border-radius: 3px; /* Bo tròn góc nút */
+    cursor: pointer; /* Con trỏ chuột thành bàn tay khi hover */
+    transition: background-color 0.3s; /* Hiệu ứng khi hover */
+}
+
+/* Đổi màu nút khi hover */
+.navbar-form-btn:hover {
+    background-color: #0056b3; /* Màu xanh đậm hơn khi hover */
+}
+
+/* Movie Details Section */
+/* Phần chi tiết phim */
+.movie-details {
+    display: flex;
+    flex-wrap: wrap; /* Đảm bảo nội dung tự xuống hàng nếu vượt quá chiều rộng */
+    margin-top: 20px;
+    gap: 20px; /* Khoảng cách giữa poster và thông tin */
+}
+
+/* Poster phim */
+.movie-poster {
+    flex: 1; /* Chiếm 1 phần không gian */
+}
+
+.movie-poster img {
+    width: 100%; /* Chiếm toàn bộ chiều rộng */
+    max-width: 300px; /* Chiều rộng tối đa */
+    border-radius: 8px; /* Bo tròn góc ảnh */
+}
+
+/* Thông tin chi tiết về phim */
+.movie-info {
+    flex: 2; /* Chiếm 2 phần không gian */
+    min-width: 300px; /* Chiều rộng tối thiểu */
+}
+
+/* Tiêu đề của phim */
+.movie-info h1 {
+    font-size: 24px; /* Kích thước chữ lớn */
+    margin-bottom: 10px;
+}
+
+/* Mô tả của phim */
+.movie-info p {
+    margin: 10px 0;
+}
+
+/* Xếp hạng phim */
+.rating span {
+    color: #ffc107; /* Màu vàng để làm nổi bật rating */
+}
+
+/* Button Styles */
+/* Định kiểu chung cho các nút */
+.buttons a {
+    text-decoration: none; /* Bỏ gạch chân */
+    padding: 10px 20px; /* Kích thước nút */
+    margin-right: 10px;
+    color: white; /* Chữ màu trắng */
+    border-radius: 5px; /* Bo tròn góc */
+    display: inline-block;
+    transition: background-color 0.3s; /* Hiệu ứng khi hover */
+}
+
+/* Nút Trailer */
+.trailer-btn {
+    background-color: #007bff; /* Màu xanh cho nút trailer */
+}
+
+/* Đổi màu nút trailer khi hover */
+.trailer-btn:hover {
+    background-color: #0056b3; /* Màu xanh đậm hơn khi hover */
+}
+
+/* Nút Watch (Xem phim) */
+.watch-btn {
+    background-color: red; /* Màu đỏ cho nút xem phim */
+}
+
+/* Đổi màu nút watch khi hover */
+.watch-btn:hover {
+    background-color: darkred; /* Màu đỏ đậm hơn khi hover */
+}
+
+
+

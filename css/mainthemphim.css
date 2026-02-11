@@ -1,0 +1,124 @@
+/* Đặt nền và màu chữ cơ bản cho toàn bộ trang */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+
+/* Tạo container để chứa form, đặt form vào giữa trang */
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề form */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Các phần tử label trong form */
+label {
+    display: block;
+    font-size: 16px;
+    margin: 10px 0 5px;
+    color: #34495e;
+}
+
+/* Các input và textarea */
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+/* Khi hover trên các input */
+input[type="text"]:hover,
+input[type="number"]:hover,
+textarea:hover,
+select:hover {
+    border-color: #3498db;
+}
+
+/* Cải thiện cho nút submit */
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+/* Khi hover nút submit */
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* Các phần tử đầu vào của form cần có khoảng cách đẹp */
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    margin-bottom: 15px;
+}
+
+/* Cải thiện cho input file */
+input[type="file"] {
+    padding: 5px;
+}
+
+/* Định dạng cho phần hiển thị của input file */
+input[type="file"]:focus {
+    border-color: #3498db;
+}
+
+/* Các mục danh mục */
+select {
+    padding: 12px;
+}
+
+/* Định dạng cho phần textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Định dạng cho các thông báo lỗi hoặc thành công */
+.success-message {
+    color: green;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.error-message {
+    color: red;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Điều chỉnh khoảng cách giữa các phần tử */
+textarea {
+    margin-bottom: 10px;
+}
